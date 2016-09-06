@@ -25,4 +25,4 @@ Property | Predicate (::RDF::Vocab) | Constraint | Applies to | Source
 :issued | DC.issued | Optional | Layer | geo_concerns/basic_geo_metadata_optional.rb
 :geo_mime_type | EBUCore.hasMimeType | Required | FileSet | file_set_metadata_required.rb
 
-* note: this property has been renamed `:keyword` in curation_concerns/basic_metadata
+* *note: this property has been renamed `:keyword` in curation_concerns/basic_metadata
